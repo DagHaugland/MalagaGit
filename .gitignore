@@ -3,3 +3,5 @@
 *.aux
 empty.txt
 *.swp
+*.blg
+*.bbl
